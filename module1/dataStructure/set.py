@@ -46,10 +46,22 @@
 #
 # print(a1.issubset(b1))
 
-#remove duplicate from the list
-numbers = [10,20,10,30,40,20,50]
-print(numbers)
-unique_elements = set(numbers)
-print(unique_elements)
-numbers = list(unique_elements)
-print(numbers)
+# #remove duplicate from the list
+# numbers = [10,20,10,30,40,20,50]
+# print(numbers)
+# unique_elements = set(numbers)
+# print(unique_elements)
+# numbers = list(unique_elements)
+# print(numbers)
+
+# An e-commerce company maintains two sets of customer IDs representing customers
+# who purchased products during two different sales.
+# diwali_sale = {101, 102, 103, 104, 105}
+# new_year_sale = {103, 104, 105, 106, 107}
+#
+#
+# Write a Python program to find:
+# 1. All unique customers who purchased during either sale. (Union)
+# 2. Customers who purchased during both sales. (Intersection)
+# 3. Customers who purchased during Diwali but not during New Year. (Difference)
+# 4. Customers who purchased during exactly one sale, but not both. (Symmetric Difference)
