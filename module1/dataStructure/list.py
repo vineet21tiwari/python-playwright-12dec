@@ -1,4 +1,4 @@
-# # list : ordered collection of elements(of any type) , also allows duplicates
+# # list : ordered collection of elements(of any type) , also allows duplicates , []
 #
 # # list = [] # empty list
 # list1 = [1,2,3,"hello",True, 45.34,"hello"]
