@@ -69,7 +69,20 @@ student = {
 }
 # 1 . due to correction the third subject's marks have been changes from 75 to 82
 # ,update the marks
+student["marks"][2] = 82
+print(student)
 
 # 2.  count how many subjects the student scored above 80 marks , store this count in
 # the same dictionary and return.
+
+count = 0
+list = student["marks"]
+print(list)
+
+for i in list:
+    if i > 80:
+        count += 1
+
+student["count"] = count
+print(student)
 
